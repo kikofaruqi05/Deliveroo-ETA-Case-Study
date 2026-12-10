@@ -3,8 +3,6 @@
 **Reducing Delivery Uncertainty: A Case Study of Courier ETA Prediction at Deliveroo**  
 Mukhlis Mustafa | BSc Business Computing, UWE Bristol
 
-[View the research poster and analysis (PDF)](Deliveroo-ETA-Research-Poster.pdf)
-
 ## Overview
 
 An academic case study exploring how machine learning can support delivery-time prediction under operational uncertainty. The poster brings together secondary research, a conceptual prediction pipeline, business context and critical reflection.
